@@ -1,0 +1,13 @@
+[book]
+title = "Aprender eBPF"
+language = "es"
+
+# alerts extensión: soporte de avisos NOTE/TIP/WARNING
+[preprocessor.alerts]
+# Soporte de tabla de contenido lateral
+[preprocessor.pagetoc]
+[output.html]
+additional-css = ["theme/pagetoc.css"]
+additional-js  = ["theme/pagetoc.js"]
+git-repository-url = "https://github.com/rubengmez/learning-ebpf-es"
+edit-url-template = "https://github.com/rubengmez/learning-ebpf-es/edit/master/{path}"
